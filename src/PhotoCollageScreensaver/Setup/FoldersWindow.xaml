@@ -62,7 +62,9 @@
 
         <DockPanel Grid.Row="2" Margin="0,5,0,0">
             <StackPanel Orientation="Horizontal" DockPanel.Dock="Left">
-                <Button Content="Add folder..." Command="{Binding AddFolderCommand}" ToolTip="Add another folder to find photos in." />
+                <Button Content="Add folder..." Command="{Binding AddFolderCommand}"
+                        CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}"
+                        ToolTip="Add another folder to find photos in." />
                 <Button Content="Remove" Command="{Binding RemoveFolderCommand}" ToolTip="Remove the selected top-level folder." />
             </StackPanel>
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">

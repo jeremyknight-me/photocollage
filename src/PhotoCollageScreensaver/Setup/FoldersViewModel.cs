@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
-using System.Windows.Forms;
 using System.Windows.Input;
+using Microsoft.Win32;
 using PhotoCollageScreensaver.Commands;
 
 namespace PhotoCollageScreensaver.Setup;
@@ -17,7 +17,7 @@ public sealed class FoldersViewModel
             AddRoot(directory);
         }
 
-        AddFolderCommand = new RelayCommand(obj => RequestFolderFromUser());
+        AddFolderCommand = new RelayCommand(obj => RequestFolderFromUser((Window)obj));
         RemoveFolderCommand = new RelayCommand(obj => RemoveSelectedRoot(), obj => SelectedNode?.IsRoot == true);
     }
 
@@ -89,20 +89,20 @@ public sealed class FoldersViewModel
         SelectedNode = null;
     }
 
-    private void RequestFolderFromUser()
+    private void RequestFolderFromUser(Window owner)
     {
-        FolderBrowserDialog dialog = new()
+        OpenFolderDialog dialog = new()
         {
-            ShowNewFolderButton = false
+            Multiselect = false
         };
         if (SelectedNode is not null)
         {
-            dialog.SelectedPath = SelectedNode.Path;
+            dialog.InitialDirectory = SelectedNode.Path;
         }
 
-        if (dialog.ShowDialog() == DialogResult.OK && !string.IsNullOrEmpty(dialog.SelectedPath))
+        if (dialog.ShowDialog(owner) == true && !string.IsNullOrEmpty(dialog.FolderName))
         {
-            AddRoot(dialog.SelectedPath);
+            AddRoot(dialog.FolderName);
         }
     }
 
