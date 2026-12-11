@@ -1,0 +1,26 @@
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.405
+
+----------------
+Installed an ASP.NET Core HTTPS development certificate.
+To trust the certificate, run 'dotnet dev-certs https --trust'
+Learn about HTTPS: https://aka.ms/dotnet-https
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+  Determining projects to restore...
+  Restored /workspace/photocollage/src/PhotoCollageScreensaver/PhotoCollageScreensaver.csproj (in 2.75 sec).
+  PhotoCollageScreensaver -> /workspace/photocollage/src/PhotoCollageScreensaver/bin/Release/net10.0-windows/win-x64/PhotoCollageScreensaver.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.83

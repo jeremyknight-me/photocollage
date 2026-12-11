@@ -1,0 +1,4 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  PhotoCollageScreensaver -> /workspace/photocollage/src/PhotoCollageScreensaver/bin/Release/net10.0-windows/win-x64/PhotoCollageScreensaver.dll
+  PhotoCollageScreensaver -> /tmp/photocollage-review-publish/

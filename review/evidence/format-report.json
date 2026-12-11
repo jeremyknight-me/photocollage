@@ -1,0 +1,38 @@
+[
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "d1310b48-1a6b-4e71-b891-14e79bda2ff8"
+      },
+      "Id": "3777bc81-03b8-4935-8b59-605f682383a9"
+    },
+    "FileName": "FullscreenImageRetriever.cs",
+    "FilePath": "/workspace/photocollage/src/PhotoCollageScreensaver/Collage/Presenters/FullscreenImageRetriever.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 31,
+        "CharNumber": 14,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "Fix whitespace formatting. Insert \u0027\\s\u0027."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "d1310b48-1a6b-4e71-b891-14e79bda2ff8"
+      },
+      "Id": "1141d790-ee7b-458a-894d-f3b945366b28"
+    },
+    "FileName": "RelayCommand.cs",
+    "FilePath": "/workspace/photocollage/src/PhotoCollageScreensaver/Commands/RelayCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 50,
+        "CharNumber": 26,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "Fix whitespace formatting. Insert \u0027\\s\u0027."
+      }
+    ]
+  }
+]

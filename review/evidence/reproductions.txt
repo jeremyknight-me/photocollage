@@ -1,0 +1,17 @@
+XML root=Configuration; loaded MaximumSize=500; expected=777
+XML root=ScreensaverConfiguration; loaded MaximumSize=500; expected=777
+XML root=CollageSettings; loaded MaximumSize=777; expected=777
+Internal XML entity result: expanded-marker
+External XML entity marker resolved: False
+Invalid but syntactically valid settings: {"Directory":null,"IsGrayscale":false,"IsRandom":true,"MaximumRotation":-1,"MaximumSize":-1,"IsFullScreen":false,"FullscreenMatchOrientation":false,"RotateBasedOnEXIF":false,"NumberOfPhotos":2147483647,"Opacity":2,"PhotoBorderType":999,"Speed":0,"UseVerboseLogging":false}
+Ordered sequence (9 reads): A.jpg,B.jpg,C.jpg,C.jpg,B.jpg,A.jpg,A.jpg,B.jpg,C.jpg
+Reload after displaying A, then loading only D (3 reads): D.jpg,D.jpg,A.jpg
+100 landscape requests with portrait-only input: skippedPortraits=2000; created=2100; rejected/disposed=2000
+Logger with unavailable log directory throws IOException
+Argument "" => ArgumentOutOfRangeException
+Argument "s" => ArgumentOutOfRangeException
+Argument " " => ArgumentOutOfRangeException
+Argument "/s" => /s
+Argument "/c:123" => /c
+OrderBy(Random.Next), 100k paths, 10 iterations: 211.85 ms; 24,024,328 allocated bytes
+Array clone + Random.Shared.Shuffle, 100k paths, 10 iterations: 20.86 ms; 8,000,280 allocated bytes

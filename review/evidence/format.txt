@@ -1,0 +1,2 @@
+/workspace/photocollage/src/PhotoCollageScreensaver/Collage/Presenters/FullscreenImageRetriever.cs(31,14): error WHITESPACE: Fix whitespace formatting. Insert '\s'. [/workspace/photocollage/src/PhotoCollageScreensaver/PhotoCollageScreensaver.csproj]
+/workspace/photocollage/src/PhotoCollageScreensaver/Commands/RelayCommand.cs(50,26): error WHITESPACE: Fix whitespace formatting. Insert '\s'. [/workspace/photocollage/src/PhotoCollageScreensaver/PhotoCollageScreensaver.csproj]
