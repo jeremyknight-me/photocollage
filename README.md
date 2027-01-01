@@ -9,6 +9,7 @@ _This project was formally maintained by [@digital-lagniappe](https://github.com
 
 | Version | Installer | Requirements |
 |---|---|---|
+| [v6.0.0](../../releases/tag/v6.0.0) | NA | .NET 11.0+ |
 | [v5.0.0](../../releases/tag/v5.0.0) | NA | .NET 10.0+ |
 | [v4.0.0](../../releases/tag/v4) | NA | .NET 6.0+ |
 | [v3.0.0](../../releases/tag/v3.0.0) | NA | .NET 5.0+ |
@@ -73,4 +74,10 @@ If you would like to manually include everything that we have set in the `csproj
 
 ```powershell
 dotnet publish -c Release --no-self-contained -r win-x64 -p:PublishSingleFile=true
+```
+
+To publish the self contained version, run the following: 
+
+```powershell
+dotnet publish -c Release -r win-x64 -p:PublishSingleFile=true -p:SelfContained=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
