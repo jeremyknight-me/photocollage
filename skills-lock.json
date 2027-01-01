@@ -1,31 +1,40 @@
 {
-  "version": 2,
   "skills": {
     "conventional-branch": {
-      "source": "conventional-branch/conventional-branch",
-      "commit": "bef28a478a12d77d25ba141bb90ac745850716ed",
-      "sourceType": "github",
+      "commit": "32c609f7e62b83a6f46a18e5409c6afb44aa100c",
+      "computedHash": "9d5c00d8472dfb9eb3a597ab63bdd244ed31496ee46257eee1d25f780b7fb061",
       "skillPath": "skills/conventional-branch/SKILL.md",
-      "computedHash": "186092eeb80c39fb02abd969408b8b1b963482cabb51086fb39d3dabbdee55eb"
+      "source": "conventional-branch/conventional-branch",
+      "sourceType": "github"
     },
-    "conventional-commit": {
-      "source": "github/awesome-copilot",
-      "commit": "93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf",
-      "sourceType": "github",
-      "skillPath": "skills/conventional-commit/SKILL.md",
-      "computedHash": "03c0c972e8d881f8d369f3bd4205761109feba7b770523c50bcba6f3c83e685f"
+    "conventional-commit-message": {
+      "commit": "c620c95b9d99f723459357e8c0b765e4c356a91f",
+      "computedHash": "ca7c5705c61159b955cd3022f035c839bdded58e06b8641dd875df34e3919a44",
+      "skillPath": "skills/conventional-commit-message/SKILL.md",
+      "source": "conventional-changelog/conventional-changelog",
+      "sourceType": "github"
+    },
+    "csharp-15": {
+      "commit": "8ae40234369dd28ffdc0541cd8d263d59d55271e",
+      "computedHash": "ffe3084a6d432c766ee11e295a5b9f35b6df27af1eedbd57ac771ec918c394ad",
+      "skillPath": "skills/csharp-15/SKILL.md",
+      "source": "jeremyknight-me/scripts",
+      "sourceType": "github"
     },
     "csharp-async": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
+      "commit": "a76e5d427864407dd014a49602153da65083da3e",
+      "computedHash": "5fd249fbacf89f08f93a2b8ede8cb030a7d7671577d829277a0042d5c89752c7",
       "skillPath": "skills/csharp-async/SKILL.md",
-      "computedHash": ""
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     },
     "csharp-xunit": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
+      "commit": "a76e5d427864407dd014a49602153da65083da3e",
+      "computedHash": "0b2a4fec896ffd99ee11fc47417705ad23e59575c1f67aa411abf3614743611e",
       "skillPath": "skills/csharp-xunit/SKILL.md",
-      "computedHash": ""
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
