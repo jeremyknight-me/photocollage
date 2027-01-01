@@ -5,17 +5,13 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ---
 
-## Unreleased
-
-TBD
-
 ## [Version 6.0.0](../../releases/tag/v6.0.0) - 1 January 2027
 
-## Added
+### Added
 
 * Added support for multiple photo folders, with the option to skip subfolders.
 
-## Changed
+### Changed
 
 * Upgraded to .NET 11
 * Removed WinForms dependency
